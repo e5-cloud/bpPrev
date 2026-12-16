@@ -1,0 +1,27 @@
+2026-10-20 21:25:10,662 INFO file=sample_batteries.csv archived=sample_batteries_20261020T155510655742Z_0ba9a2b61bf44e1b9d01aa3bdf0db047.csv inserted=5 invalid=0 duplicates=0
+2026-10-20 21:30:10,340 ERROR file=demo.csv line=3 validation errors: manufacturing_country: must be an assigned uppercase ISO alpha-2 code
+2026-10-20 21:30:10,345 INFO file=demo.csv archived=demo_20261020T160010341921Z_c2088dd686c44474bc73afdebaf35751.csv inserted=1 invalid=1 duplicates=0
+2026-10-20 21:34:38,528 ERROR file=demo.csv line=2 duplicate battery identifier or model/serial; skipped
+2026-10-20 21:34:38,529 ERROR file=demo.csv line=3 validation errors: manufacturing_country: must be an assigned uppercase ISO alpha-2 code
+2026-10-20 21:34:38,532 INFO file=demo.csv archived=demo_20261020T160438529601Z_7804a830ce954bd591da0a2d5c444124.csv inserted=0 invalid=1 duplicates=1
+2026-10-21 08:51:34,366 INFO <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-10-21 08:51:34,367 INFO Probing node bootstrap-0 broker version
+2026-10-21 08:51:34,368 INFO <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-10-21 08:51:34,484 INFO Broker version identified as 2.6.0
+2026-10-21 08:51:34,484 INFO Set configuration api_version=(2, 6, 0) to skip auto check_version requests on startup
+2026-10-21 08:51:54,863 ERROR Poll failed (ServerSelectionTimeoutError); input files retained
+2026-10-21 08:51:54,867 INFO Closing the Kafka producer with 5 secs timeout.
+2026-10-21 08:51:54,869 INFO <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-10-21 08:53:46,248 INFO <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-10-21 08:53:46,249 INFO Probing node bootstrap-0 broker version
+2026-10-21 08:53:46,250 INFO <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-10-21 08:53:46,355 INFO Broker version identified as 2.6.0
+2026-10-21 08:53:46,355 INFO Set configuration api_version=(2, 6, 0) to skip auto check_version requests on startup
+2026-10-21 08:53:47,035 ERROR file=bad_batteries.csv line=2 validation errors: manufacturing_country: must be an assigned uppercase ISO alpha-2 code
+2026-10-21 08:53:47,040 INFO <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-10-21 08:53:47,041 INFO <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-10-21 08:53:47,042 INFO <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-10-21 08:53:47,238 INFO file=bad_batteries.csv line=2 DLQ delivered topic=battery_passports_dlq partition=0 offset=0
+2026-10-21 08:53:47,241 INFO file=bad_batteries.csv archived=bad_batteries_20261021T032347238951Z_9a7e39787d4d48d5b6f560ce57d171da.csv inserted=0 invalid=1 duplicates=0
+2026-10-21 08:53:47,251 INFO Closing the Kafka producer with 5 secs timeout.
+2026-10-21 08:53:47,252 INFO <BrokerConnection node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
